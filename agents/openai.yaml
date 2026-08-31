@@ -1,6 +1,6 @@
 interface:
   display_name: "Google Scholar 引用清单核验"
   short_description: "核验谷歌学术并生成完整与更新两版Excel"
-  default_prompt: "Use $google-scholar-citation-workbook to merge these citation workbooks, verify cited-by relationships in Google Scholar, and return both the complete and stripped shuffled Excel versions."
+  default_prompt: "Use $google-scholar-citation-workbook to merge these citation workbooks, verify cited-by relationships in Google Scholar, and return both the complete and updated Excel versions."
 policy:
   allow_implicit_invocation: true
