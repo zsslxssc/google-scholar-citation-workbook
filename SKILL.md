@@ -31,6 +31,10 @@ Normalize Unicode, case, whitespace, punctuation, and dash variants before compa
 
 ## Workflow
 
+### Anti-bot safety is mandatory
+
+Google Scholar must be accessed only through the user's visible, logged-in Chrome session. Process one customer paper at a time on one top-level page, wait at least 8 seconds between navigations, and save a checkpoint after each completed sheet. Never use parallel tabs, hidden iframes, direct HTTP/XHR/fetch scraping, header spoofing, proxy or regional-domain rotation, or any other technique intended to evade rate limits. Stop immediately on CAPTCHA, `Sorry...`, or an automated-query warning; ask the user to complete any visible verification and resume only after the required cooldown. Do not claim a citation is effective until it appears in the cited-by detail results.
+
 1. Inspect every input workbook and render representative sheets before changing anything. Never overwrite the source files.
 2. Load the bundled workspace dependencies required by the spreadsheet skill. Copy `scripts/prepare_inputs.mjs` into a writable task-specific temp directory containing the loader-provided `node_modules` symlink, then run:
 
