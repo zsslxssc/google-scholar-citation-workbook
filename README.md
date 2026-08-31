@@ -22,6 +22,8 @@ Verify each candidate only when it appears in the matching Google Scholar cited-
 
 The conversation must have spreadsheet authoring support and a browser session able to access Google Scholar. Google Scholar may require the user to complete CAPTCHA or wait through a rate-limit cooldown. The workflow never bypasses those controls and never treats an ordinary search result as proof of an effective citation.
 
+The anti-bot rule is strict: use one visible Chrome page at a time, keep at least 8 seconds between Scholar navigations, and stop for CAPTCHA or `Sorry...` rate-limit pages. Do not use parallel tabs, hidden frames, direct requests, spoofed headers, proxy/domain rotation, or other bypasses.
+
 ## Included Files
 
 - `SKILL.md`: routing, rules, safety boundaries, and output contract.
