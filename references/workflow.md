@@ -17,6 +17,10 @@ Within a sheet, the normalized candidate title is the relationship key. Later in
 
 ## Scholar Resolution
 
+### Anti-bot safety is mandatory
+
+Use only the user's visible Chrome session and normal top-level navigation. Work serially, one customer paper at a time, with at least an 8-second gap between Scholar navigations. Do not use parallel tabs, hidden iframes, direct HTTP/XHR/fetch scraping, header spoofing, proxy or regional-domain rotation, or any other rate-limit evasion. Save a checkpoint after every completed sheet. Stop immediately on CAPTCHA, `Sorry...`, or an automated-query warning; ask the user to complete visible verification and resume only after the required cooldown.
+
 For each customer paper:
 
 1. Search its exact title in Google Scholar through the user's Chrome session.
